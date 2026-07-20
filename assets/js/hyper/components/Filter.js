@@ -12,6 +12,7 @@ export default function Filter(props) {
     return (
         <div className="filter">
             <h4>filter</h4>
+            {/* Type of property */}
             <select name="propertyType" placeholder="Type">
                 <option value="volvo">New Homes</option>
                 <option value="saab">Homes</option>
@@ -22,6 +23,7 @@ export default function Filter(props) {
                 <option value="audi">Garages</option>
                 <option value="audi">Buildings</option>
             </select>
+            {/* Transaction type */}
             <div class="filter__trans-type">
                 <p class="filter__radio-title">transaction</p>
                 <input type="radio" id="buy" name="fav_transaction" value="BUT" />
@@ -29,6 +31,7 @@ export default function Filter(props) {
                 <input type="radio" id="rent" name="fav_transaction" value="RENT" />
                 <label for="css">rent</label><br/>
             </div>
+            {/* min and max price */}
             <div class="filter__prices">
                 <select>
                     <option value="" disabled selected>min</option>
@@ -39,6 +42,7 @@ export default function Filter(props) {
                     <option value="hurr">Durr</option>
                 </select>
             </div>
+            {/* number of rooms select */}
             <div class="filter__rooms-section">
                 <p class="filter__checkbox-title">rooms</p>
                 <input type="checkbox" id="1" name="1" value="1" />
@@ -52,6 +56,7 @@ export default function Filter(props) {
                 <input type="checkbox" id="5" name="5" value="5" />
                 <label for="5">5 or more</label><br/>
             </div>
+            {/* extra filters */}
             <div class="filter__moar">
                 <p class="filter__checkbox-title">more filters</p>
                 <input type="checkbox" id="1" name="1" value="1" />
